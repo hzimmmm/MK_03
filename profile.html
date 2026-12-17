@@ -1,46 +1,260 @@
 <!DOCTYPE html>
-<html>
+<html lang="ms">
 <head>
-    <title>DFK20013 MK03</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pelajar DIT2F</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <h1>DFK20013 Web Design Technology</h1>
-    <h2>Penggayaan CSS3</h2>
+    <header id="main-header">
+        <h1>Profil Pelajar</h1>
+        <p>DFK20013 Web Design Technology</p>
+        <p>Jabatan Teknologi Maklumat dan Komunikasi</p>
+    </header>
 
-    <p class="highlight">
-        Selamat datang ke laman web saya.
-    </p>
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="#biodata">Biodata</a></li>
+            <li><a href="#kemahiran">Kemahiran Web</a></li>
+            <li><a href="#jadual">Jadual Kuliah</a></li>
+            <li><a href="#kursus">Senarai Kursus</a></li>
+        </ul>
+    </nav>
 
-    <h3>Maklumat Pelajar</h3>
+    <main>
 
-    <table>
-        <tr>
-            <th>Nama</th>
-            <th>Kelas</th>
-            <th>Kursus</th>
-        </tr>
+        <section id="biodata" class="card-box">
+            <h2 class="highlight">Biodata Pelajar</h2>
 
-        <tr>
-            <td>Muhammad Fiqrul Hazim</td>
-            <td>DIT2F</td>
-            <td>DIT</td>
-        </tr>
+            <p>Nama: <strong>Muhammad Fiqrul Hazim Bin Mohd Fadzil</strong></p>
+            <p>No. Pendaftaran: 18DIT26F1118</p>
+            <p>Kelas: DIT2F</p>
+            <p>Umur: 18 Tahun</p>
+            <p>Hobi: Bermain Game</p>
+            <p>Asal: Padang Besar, Perlis</p>
+        </section>
 
-        <tr>
-            <td>Pelajar 2</td>
-            <td>DIT2F</td>
-            <td>DIT</td>
-        </tr>
+        <section id="kemahiran" class="card-box">
+            <h2 class="highlight">Kemahiran Web Yang Dipelajari</h2>
 
-        <tr>
-            <td>Pelajar 3</td>
-            <td>DIT2F</td>
-            <td>DIT</td>
-        </tr>
-    </table>
+            <ol>
+                <li>Asas HTML</li>
+                <li>HTML Heading dan Paragraph</li>
+                <li>HTML List</li>
+                <li>HTML Table</li>
+                <li>HTML Form</li>
+                <li>HTML Image</li>
+                <li>HTML Link dan Navigation</li>
+                <li>HTML Semantic Elements</li>
+                <li>CSS Inline, Internal dan External</li>
+                <li>CSS Element, Class dan ID Selector</li>
+                <li>CSS Box Model</li>
+                <li>CSS Margin, Padding dan Border</li>
+                <li>CSS Background dan Text Styling</li>
+                <li>CSS Hover Effect</li>
+                <li>CSS Table Styling</li>
+            </ol>
+        </section>
+
+        <section id="jadual" class="card-box">
+            <h2 class="highlight">Jadual Waktu Kelas DIT2F</h2>
+
+            <p>Tarikh Kuat Kuasa: 30 November 2026</p>
+            <p>Sesi: Sesi 2 2026/2027</p>
+            <p>Jabatan: Teknologi Maklumat dan Komunikasi</p>
+
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <th>Hari / Masa</th>
+                        <th>8:00 - 9:00</th>
+                        <th>9:00 - 10:00</th>
+                        <th>10:00 - 11:00</th>
+                        <th>11:00 - 12:00</th>
+                        <th>12:00 - 1:00</th>
+                        <th>1:00 - 2:00</th>
+                        <th>2:00 - 3:00</th>
+                        <th>3:00 - 4:00</th>
+                        <th>4:00 - 5:00</th>
+                        <th>5:00 - 6:00</th>
+                        <th>6:00 - 7:00</th>
+                    </tr>
+
+                    <tr>
+                        <th>ISNIN</th>
+                        <td colspan="2">
+                            DFC20313(L)<br>MIZA<br>BKJ_1
+                        </td>
+                        <td colspan="2">
+                            DFC20283(L)<br>TS. NAZNI<br>BKJ_2
+                        </td>
+                        <td></td>
+                        <td></td>
+                        <td colspan="3">
+                            DFC20293(P)<br>AISHAH<br>MRK
+                        </td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>SELASA</th>
+                        <td colspan="2">
+                            DBM20153(L)<br>NOORLIYANA<br>BK_AK1
+                        </td>
+                        <td colspan="3">
+                            DFC20313(P)<br>MIZA<br>MP
+                        </td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>RABU</th>
+                        <td></td>
+                        <td></td>
+                        <td colspan="2">
+                            MPU23282(TU), MPU23392(TU)<br>
+                            ROSHADAH, FAREEHA<br>
+                            TECC1.0, BK1-2.7
+                        </td>
+                        <td></td>
+                        <td></td>
+                        <td colspan="2">
+                            MPU24091(P), MPU24101(P)<br>
+                            MARIAM<br>BKJ_4
+                        </td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>KHAMIS</th>
+                        <td colspan="2">
+                            DBM20153(TU)<br>NOORLIYANA<br>BK_63
+                        </td>
+                        <td colspan="3">
+                            DFK20013(P)<br>SABRI<br>MP
+                        </td>
+                        <td></td>
+                        <td colspan="2">
+                            DFC20293(L)<br>AISHAH<br>BKJ_2
+                        </td>
+                        <td>
+                            MPU23282(L), MPU23392(L)<br>
+                            ROSHADAH, FAREEHA<br>
+                            BK1-2.6, MB3
+                        </td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                    <tr>
+                        <th>JUMAAT</th>
+                        <td colspan="2">
+                            DFC20283(P)<br>TS. NAZNI<br>HPM_4
+                        </td>
+                        <td colspan="2">
+                            DFK20013(L)<br>SABRI<br>MP
+                        </td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+
+                </table>
+            </div>
+        </section>
+
+        <section id="kursus" class="card-box">
+            <h2 class="highlight">Senarai Kursus dan Jam Kredit</h2>
+
+            <table>
+                <tr>
+                    <th>Kod</th>
+                    <th>Nama Kursus</th>
+                    <th>Jam Kredit</th>
+                </tr>
+
+                <tr>
+                    <td>DBM20153</td>
+                    <td>Discrete Mathematics</td>
+                    <td>3.0</td>
+                </tr>
+
+                <tr>
+                    <td>DFC20283</td>
+                    <td>Database Fundamentals</td>
+                    <td>3.0</td>
+                </tr>
+
+                <tr>
+                    <td>DFC20293</td>
+                    <td>Network and Data Communication</td>
+                    <td>3.0</td>
+                </tr>
+
+                <tr>
+                    <td>DFC20313</td>
+                    <td>Cybersecurity Fundamentals</td>
+                    <td>3.0</td>
+                </tr>
+
+                <tr>
+                    <td>DFK20013</td>
+                    <td>Web Design Technology</td>
+                    <td>3.0</td>
+                </tr>
+
+                <tr>
+                    <td>MPU23282</td>
+                    <td>Pengajian Islam</td>
+                    <td>2.0</td>
+                </tr>
+
+                <tr>
+                    <td>MPU23392</td>
+                    <td>Pendidikan Moral</td>
+                    <td>2.0</td>
+                </tr>
+
+                <tr>
+                    <td>MPU24091</td>
+                    <td>Sukan 2</td>
+                    <td>1.0</td>
+                </tr>
+
+                <tr>
+                    <td>MPU24101</td>
+                    <td>Kelab/Persatuan 2</td>
+                    <td>1.0</td>
+                </tr>
+
+                <tr>
+                    <th colspan="2">JUMLAH</th>
+                    <th>21.0</th>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Fiqrul Hazim</p>
+        <p>DFK20013 Web Design Technology</p>
+    </footer>
 
 </body>
 </html>

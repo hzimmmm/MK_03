@@ -1,38 +1,127 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #f2f2f2;
-    font-family: Arial;
-    margin: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #eee9df;
+    color: #40382f;
+    padding: 20px;
+    line-height: 1.6;
 }
 
-h1 {
-    color: blue;
+/* Main Header */
+#main-header {
+    background-color: #665747;
+    color: white;
+    padding: 30px;
     text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
 }
 
-h2 {
-    text-align: center;
+/* Navigation Menu */
+.nav-menu {
+    background-color: #87947a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
 }
 
+.nav-menu ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.nav-menu ul li a:hover {
+    background-color: #665747;
+    border-radius: 5px;
+}
+
+/* Card Box */
+.card-box {
+    background-color: #faf8f2;
+    border: 1px solid #d5cbbb;
+    border-left: 5px solid #87947a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Highlight */
 .highlight {
-    background-color: yellow;
-    padding: 10px;
+    background-color: #e5dfd1;
+    color: #665747;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+/* Paragraph */
+p {
+    margin-bottom: 8px;
+}
+
+/* List */
+ol {
+    padding-left: 25px;
+}
+
+ol li {
+    padding: 4px;
+}
+
+/* Table */
+.table-container {
+    overflow-x: auto;
+    margin-top: 15px;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #faf8f2;
 }
 
 th, td {
-    border: 1px solid black;
+    border: 1px solid #b9ad9c;
     padding: 10px;
     text-align: center;
 }
 
 th {
-    background-color: lightblue;
+    background-color: #87947a;
+    color: white;
 }
 
-tr:nth-child(even) {
-    background-color: lightgray;
+td {
+    font-size: 12px;
+}
+
+/* Alternating Row Colours */
+tbody tr:nth-child(even) {
+    background-color: #e9e3d8;
+}
+
+/* Footer */
+footer {
+    background-color: #665747;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
 }
