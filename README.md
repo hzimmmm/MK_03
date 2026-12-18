@@ -7,16 +7,16 @@ Nama Pelajar	MUHAMMAD FIQRUL HAZIM BIN MOHD FADZIL
 No. Pendaftaran 	18DIT26F1118
 Kelas	DIT2F
 
-SOALAN 1
-Terangkan perbezaan antara Margin dan Padding dalam konsep Model Kotak CSS (CSS Box Model).
-Jawapan:
-Margin : ruang di luar border yang memisahkan sesuatu elemen daripada elemen lain.
-Padding : ruang di dalam border, iaitu ruang antara kandungan (content) dengan border.
+SOALAN 1:PERBEZAAN MARGIN DAN PADDING
 
-SOALAN 2
-Diberikan selektor #header, .title dan h1. Susunkan ketiga-tiga selektor mengikut turutan keutamaan spesifisiti daripada yang paling tinggi kepada paling rendah.
-Jawapan:
-1. #header  -  ID Selector (paling tinggi)
-2. .title  -  Class Selector (sederhana)
-3. h1  -  Element Selector (paling rendah)
-Susunan spesifisiti: #header > .title > h1
+Margin:
+-Ruang kosong di luar elemen yang digunakan untuk memberikan jarak antara satu elemen dengan elemen yang lain.
+
+Padding:
+-Padding ialah ruang kosong didalam elemen, iaitu jarak antara 'content' dengan 'border' elemen.
+
+SOALAN 2:SUSUNAN SELECTOR 
+
+1)#header - ID Selector
+2).title  - Class Selector
+3)h1      - Element Selector
